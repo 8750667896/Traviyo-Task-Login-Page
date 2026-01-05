@@ -1,0 +1,84 @@
+﻿@{
+    ViewBag.Title = "Assign Role";
+    var empId = ViewBag.EmpId;
+}
+
+<h2>Assign Role to Employee</h2>
+
+<input type="hidden" id="hdnEmpId" value="@empId" />
+
+<table>
+    <tr>
+        <td>Select Role :</td>
+        <td>
+            <select id="ddlRoles">
+                <option value="0">-- Select Role --</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td></td>
+        <td>
+            <input type="button" value="Assign Role" onclick="AssignRole()" />
+        </td>
+    </tr>
+</table>
+
+<script src="~/Scripts/jquery-3.7.0.min.js"></script>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        LoadRoles();
+    });
+
+    function LoadRoles() {
+        $.ajax({
+            url: '@Url.Action("ShowRoles", "Role")', 
+            type: 'GET',
+            success: function (data) {
+                var roles = JSON.parse(data);
+                for (var i = 0; i < roles.length; i++) {
+                    $("#ddlRoles").append(
+                        $("<option></option>")
+                            .val(roles[i].RoleId)
+                            .text(roles[i].RoleName)
+                    );
+                }
+            },
+            error: function () {
+                alert("Error loading roles");
+            }
+        });
+    }
+
+    function AssignRole() {
+        var empId = $("#hdnEmpId").val();
+        var roleId = $("#ddlRoles").val();
+
+        if (roleId == "0") {
+            alert("Please select a role");
+            return;
+        }
+
+        $.ajax({
+            url: '@Url.Action("AssignRole", "Role")',
+            type: 'POST',
+            data: {
+                empid: empId,
+                roleid: [roleId]   
+            },
+            success: function (res) {
+                if (res.success) {
+                    alert("Role assigned successfully!");
+                    window.location.href = "/Login/LoginEmployee";
+                } else {
+                    alert("Role assignment failed");
+                }
+            },
+            error: function () {
+                alert("Something went wrong");
+            }
+        });
+    }
+</script>

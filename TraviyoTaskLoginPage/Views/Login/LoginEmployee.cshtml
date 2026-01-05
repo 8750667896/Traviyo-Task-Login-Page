@@ -1,0 +1,61 @@
+﻿@{
+    ViewBag.Title = "Login Employee";
+}
+
+<h2>Login</h2>
+
+<table>
+    <tr>
+        <td>Email:</td>
+        <td><input type="text" id="Email" placeholder="Enter email" /></td>
+    </tr>
+    <tr>
+        <td>Password:</td>
+        <td><input type="password" id="Password" placeholder="Enter password" /></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td><input type="button" value="Login" onclick="SubmitLogin()" /></td>
+    </tr>
+</table>
+
+
+<hr />
+
+<p>
+    New Employee?
+    <a href="/Register/AddEmployee">Register Here</a>
+</p>
+
+
+<script src="~/Scripts/jquery-3.7.0.min.js"></script>
+<script type="text/javascript">
+    function SubmitLogin() {
+        var email = $("#Email").val().trim();
+        var password = $("#Password").val().trim();
+
+        if(email === "" || password === "") {
+            alert("Please enter both email and password.");
+            return;
+        }
+
+        $.ajax({
+            url: '@Url.Action("LoginEmployee","Login")',
+            type: 'POST',
+            data: { Email: email, Password: password },
+            success: function (data) {
+                if (data.success) {
+                    alert(data.message);
+
+                    // Redirect based on role
+                    window.location.href = data.redirectUrl;
+                } else {
+                    alert(data.message);
+                }
+            },
+            error: function () {
+                alert("Something went wrong during login.");
+            }
+        });
+    }
+</script>

@@ -1,0 +1,83 @@
+﻿
+@{
+    ViewBag.Title = "AddEmployee";
+}
+
+<h2>AddEmployee</h2>
+
+<table>
+    <tr>
+        <td>Name : </td>
+        <td><input type="text" id="txtname" /></td>
+    </tr>
+
+    <tr>
+        <td>Email : </td>
+        <td><input type="email" id="txtemail" /></td>
+    </tr>
+
+    <tr>
+        <td>Password : </td>
+        <td><input type="password" id="txtpassword" /></td>
+    </tr>
+
+    <tr>
+        <td>Department : </td>
+        <td>
+            <select id="ddldept">
+                <option value="0">--Select--</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Name : </td>
+        <td><input type="submit" value="Submit" id="btnsubmit" onclick="Register()" /></td>
+    </tr>
+</table>
+
+<script src="~/Scripts/jquery-3.7.0.min.js"></script>
+<script type="text/javascript">
+    $(document).ready(function () {
+        BindDepartment();
+    });
+
+    function Register() {
+        $.ajax({
+            url: '@Url.Action("RegisterEmployee", "Register")',
+            type: 'post',
+            data: { Name: $("#txtname").val(), Email: $("#txtemail").val(), Password: $("#txtpassword").val(), Department: $("#ddldept").val() },
+            success: function (res) {
+                if (res.success) {
+                    alert(res.message);
+                    window.location.href = "/Role/AssignRoleForNew?empId=" + res.empId;
+                }
+            },
+            error: function () {
+                alert("Not Registered ");
+            }
+        });
+    }
+
+
+    function BindDepartment() {
+        $.ajax({
+            url: '@Url.Action("ShowDepartment", "Register")',
+            type: 'post',
+            data: {},
+            success: function (data) {
+                var data = JSON.parse(data);
+                for (var i = 0; i < data.length; i++) {
+                    $("#ddldept").append($('<option></option>').html(data[i].deptname).val(data[i].deptid));
+                }
+            },
+            error: function () {
+                alert("Department not Displayed");
+            }
+        });
+    }
+
+
+</script>
+
+

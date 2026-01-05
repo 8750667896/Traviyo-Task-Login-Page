@@ -1,0 +1,101 @@
+﻿
+@{
+    ViewBag.Title = "AddRole";
+}
+
+<h2>AddRole</h2>
+
+<table>
+
+    <tr>
+        <td>List of Employees : </td>
+        <td>
+            <select id="ddlEmployee">
+                <option value="0">--Select Employee--</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td></td>
+        <td>
+            <select id="ddlRoles" multiple>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td></td>
+        <td>
+            <input type="button" value="Assign Roles" onclick="AssignRoles()" />
+        </td>
+    </tr>
+</table>
+
+<script src="~/Scripts/jquery-3.7.0.min.js"></script>
+<script type="text/javascript">
+    $(document).ready(function () {
+        BindRoles();
+        BindEmployees();
+    });
+
+    function AssignRoles() {
+        $.ajax({
+            url: '@Url.Action("AssignRole","Role")',
+            type: 'post',
+            data: { empid: $("#ddlEmployee").val(), roleid: $("#ddlRoles").val() },
+            success: function (data) {
+                if (data.success) {
+                    alert(data.message);
+                    $("#ddlEmployee").val("0");
+                    $("#ddlRoles").val([]);
+                } else {
+                    alert("Roles not assigned!");
+                }
+            },
+            error: function () {
+                alert(" Something went wrong in  role assigned ....!!");
+            }
+        });
+    }
+
+
+     function BindRoles() {
+     $.ajax({
+         url: '@Url.Action("ShowRoles", "Role")',
+         type: 'post',
+         data: { },
+         success: function (data) {
+             var data = JSON.parse(data);
+             for (var i = 0; i < data.length; i++) {
+                 $("#ddlRoles").append($('<option></option>').html(data[i].RoleName).val(data[i].RoleId));
+             }
+         },
+         error: function () {
+             alert("Roles not loaded ....!!");
+         }
+     });
+ }
+
+
+     function BindEmployees() {
+    $.ajax({
+        url: '@Url.Action("ShowEmployee", "Role")',
+        type: 'post',
+        data: { },
+        success: function (data) {
+            var data = JSON.parse(data);
+            for (var i = 0; i < data.length; i++) {
+                $("#ddlEmployee").append($('<option></option>').html(data[i].empname).val(data[i].empid));
+            }
+        },
+        error: function () {
+            alert("Employees not loaded ....!!");
+        }
+    });
+}
+
+</script>
+
+
+

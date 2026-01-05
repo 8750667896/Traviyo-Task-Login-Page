@@ -1,0 +1,315 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Traviyo\\TraviyoTaskLoginPage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|e:\\traviyo\\traviyotaskloginpage\\traviyotaskloginpage\\controllers\\hrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\controllers\\hrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|e:\\traviyo\\traviyotaskloginpage\\traviyotaskloginpage\\views\\hr\\hrdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\views\\hr\\hrdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|e:\\traviyo\\traviyotaskloginpage\\traviyotaskloginpage\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|e:\\traviyo\\traviyotaskloginpage\\traviyotaskloginpage\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|E:\\Traviyo\\TraviyoTaskLoginPage\\traviyotaskloginpage\\views\\login\\loginemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\views\\login\\loginemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|e:\\traviyo\\traviyotaskloginpage\\traviyotaskloginpage\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|e:\\traviyo\\traviyotaskloginpage\\traviyotaskloginpage\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|e:\\traviyo\\traviyotaskloginpage\\traviyotaskloginpage\\views\\role\\assignrolefornew.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\views\\role\\assignrolefornew.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|E:\\Traviyo\\TraviyoTaskLoginPage\\traviyotaskloginpage\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|E:\\Traviyo\\TraviyoTaskLoginPage\\traviyotaskloginpage\\views\\register\\addemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\views\\register\\addemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|E:\\Traviyo\\TraviyoTaskLoginPage\\traviyotaskloginpage\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|E:\\Traviyo\\TraviyoTaskLoginPage\\traviyotaskloginpage\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|E:\\Traviyo\\TraviyoTaskLoginPage\\traviyotaskloginpage\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|E:\\Traviyo\\TraviyoTaskLoginPage\\traviyotaskloginpage\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|E:\\Traviyo\\TraviyoTaskLoginPage\\traviyotaskloginpage\\common\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\common\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|E:\\Traviyo\\TraviyoTaskLoginPage\\traviyotaskloginpage\\models\\tblemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\models\\tblemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|E:\\Traviyo\\TraviyoTaskLoginPage\\traviyotaskloginpage\\views\\role\\addrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5748246D-1E58-4F46-AC27-F2C1015F5015}|TraviyoTaskLoginPage\\TraviyoTaskLoginPage.csproj|solutionrelative:traviyotaskloginpage\\views\\role\\addrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\App_Start\\RouteConfig.cs",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T08:27:02.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Controllers\\LoginController.cs",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:31:00.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginEmployee.cshtml",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Login\\LoginEmployee.cshtml",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Views\\Login\\LoginEmployee.cshtml",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Login\\LoginEmployee.cshtml",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Views\\Login\\LoginEmployee.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T11:59:38.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssignRoleForNew.cshtml",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Role\\AssignRoleForNew.cshtml",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Views\\Role\\AssignRoleForNew.cshtml",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Role\\AssignRoleForNew.cshtml",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Views\\Role\\AssignRoleForNew.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T07:44:28.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Controllers\\AdminController.cs",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:03:56.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T05:29:55.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HRController.cs",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\HRController.cs",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Controllers\\HRController.cs",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\HRController.cs",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Controllers\\HRController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:13:20.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HrDashboard.cshtml",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\HR\\HrDashboard.cshtml",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Views\\HR\\HrDashboard.cshtml",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\HR\\HrDashboard.cshtml",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Views\\HR\\HrDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T06:18:29.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Controllers\\RegisterController.cs",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Controllers\\RegisterController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T10:13:29.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T13:35:26.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddEmployee.cshtml",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Register\\AddEmployee.cshtml",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Views\\Register\\AddEmployee.cshtml",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Register\\AddEmployee.cshtml",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Views\\Register\\AddEmployee.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAYwDYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T11:17:07.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Controllers\\RoleController.cs",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAuwFIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T12:20:30.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwBcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T12:10:24.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddRole.cshtml",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Role\\AddRole.cshtml",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Views\\Role\\AddRole.cshtml",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Views\\Role\\AddRole.cshtml",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Views\\Role\\AddRole.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAwDYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T12:45:32.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Common\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Common\\PasswordHelper.cs",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Common\\PasswordHelper.cs",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Common\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:51:30.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Web.config",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Web.config",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Web.config",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-03T10:10:34.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "tblEmployees.cs",
+              "DocumentMoniker": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Models\\tblEmployees.cs",
+              "RelativeDocumentMoniker": "TraviyoTaskLoginPage\\Models\\tblEmployees.cs",
+              "ToolTip": "E:\\Traviyo\\TraviyoTaskLoginPage\\TraviyoTaskLoginPage\\Models\\tblEmployees.cs",
+              "RelativeToolTip": "TraviyoTaskLoginPage\\Models\\tblEmployees.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T10:19:31.196Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

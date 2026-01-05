@@ -1,0 +1,70 @@
+﻿@{
+    ViewBag.Title = "Admin Dashboard";
+}
+
+<h2>Admin Dashboard</h2>
+
+<p>Welcome Admin</p>
+
+<hr />
+
+<h3>Employee List</h3>
+
+<table id="tblEmployees" border="1" cellpadding="5" cellspacing="0" style="width:100%">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Roles</th>
+        </tr>
+    </thead>
+    <tbody>
+    </tbody>
+</table>
+
+<hr />
+
+<h3>Actions</h3>
+<ul>
+    <li>
+        <a href="/Register/AddEmployee">Register Employee</a>
+    </li>
+    <li>
+        <a href="/Role/AddRole">Assign Role</a>
+    </li>
+</ul>
+
+<script src="~/Scripts/jquery-3.7.0.min.js"></script>
+
+<script>
+    $(document).ready(function () {
+        loadEmployees();
+    });
+
+    function loadEmployees() {
+        $.ajax({
+            url: '@Url.Action("GetAllEmployees", "Admin")',
+            type: 'GET',
+            success: function (data) {
+                var employees = JSON.parse(data);
+                var tbody = $("#tblEmployees tbody");
+                tbody.empty();
+
+                for (var i = 0; i < employees.length; i++) {
+                    var row = "<tr>"
+                        + "<td>" + employees[i].empname + "</td>"
+                        + "<td>" + employees[i].empemail + "</td>"
+                        + "<td>" + employees[i].deptname + "</td>"
+                        + "<td>" + employees[i].Roles + "</td>"
+                        + "</tr>";
+
+                    tbody.append(row);
+                }
+            },
+            error: function () {
+                alert("Failed to load employees");
+            }
+        });
+    }
+</script>

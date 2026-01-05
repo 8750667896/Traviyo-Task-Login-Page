@@ -1,0 +1,50 @@
+﻿@{
+    ViewBag.Title = "HR Dashboard";
+}
+
+<h2>HR Dashboard</h2>
+
+<p>Welcome HR</p>
+
+<table id="tblHREmployees" border="1" cellpadding="5" cellspacing="0" style="width:100%; border-collapse:collapse;">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+        </tr>
+    </thead>
+    <tbody>
+    </tbody>
+</table>
+
+<script src="~/Scripts/jquery-3.7.0.min.js"></script>
+<script type="text/javascript">
+    $(document).ready(function () {
+        LoadHREmployees();
+    });
+
+    function LoadHREmployees() {
+        $.ajax({
+            url: '@Url.Action("GetHREmployees", "HR")',
+            type: 'GET',
+            success: function (data) {
+                var employees = JSON.parse(data);
+                var tbody = $("#tblHREmployees tbody");
+                tbody.empty();
+
+                for (var i = 0; i < employees.length; i++) {
+                    var row = "<tr>" +
+                        "<td>" + employees[i].empname + "</td>" +
+                        "<td>" + employees[i].empemail + "</td>" +
+                        "<td>" + employees[i].deptname + "</td>" +
+                        "</tr>";
+                    tbody.append(row);
+                }
+            },
+            error: function () {
+                alert("Error loading HR employees.");
+            }
+        });
+    }
+</script>
